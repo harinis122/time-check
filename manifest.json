@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Time Check",
+  "version": "1.0",
+  "description": "Be mindful of time spent browsing!",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.linkedin.com/*",
+        "*://mail.google.com/*",
+        "*://netflix.com/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
